@@ -1,0 +1,60 @@
+{
+  "format": "recallmint/v1",
+  "id": "646ddf50-cade-42b7-b8f0-50c75f4b25dc",
+  "title": "The marsh observatory",
+  "subtitle": "",
+  "chapters": [
+    {
+      "id": "ee9c49dd-8c97-4fd9-9e78-36f85d5e8142",
+      "name": "Basics",
+      "requires": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "81453968-c3d1-434b-a8cb-0622f5dcf87f",
+      "title": "notes.md",
+      "text": "# The marsh observatory\nBeacon: a small lamp on the north pier.\nWhen does the field lab open? :: At nine in the morning.\nThe silent night watch lasts **three hours**.\nThe sensor records a reading every 15 minutes."
+    }
+  ],
+  "cards": [
+    {
+      "id": "a24db076-e341-4180-a6e4-1f72fa191ef7",
+      "topic": "ee9c49dd-8c97-4fd9-9e78-36f85d5e8142",
+      "front": "Explain “Beacon”.",
+      "back": "a small lamp on the north pier.",
+      "hint": "The marsh observatory",
+      "source": "81453968-c3d1-434b-a8cb-0622f5dcf87f",
+      "quote": "Beacon: a small lamp on the north pier."
+    },
+    {
+      "id": "1af3e097-afab-42ac-991b-9728a6afeeef",
+      "topic": "ee9c49dd-8c97-4fd9-9e78-36f85d5e8142",
+      "front": "When does the field lab open?",
+      "back": "At nine in the morning.",
+      "hint": "The marsh observatory",
+      "source": "81453968-c3d1-434b-a8cb-0622f5dcf87f",
+      "quote": "When does the field lab open? :: At nine in the morning."
+    },
+    {
+      "id": "af3c5c10-dc20-40d2-901c-98583b4b05b9",
+      "topic": "ee9c49dd-8c97-4fd9-9e78-36f85d5e8142",
+      "front": "The silent night watch lasts _____.",
+      "back": "three hours",
+      "hint": "The marsh observatory",
+      "source": "81453968-c3d1-434b-a8cb-0622f5dcf87f",
+      "quote": "The silent night watch lasts **three hours**."
+    },
+    {
+      "id": "7735d013-2d62-4353-adc8-243f0837a6d2",
+      "topic": "ee9c49dd-8c97-4fd9-9e78-36f85d5e8142",
+      "front": "The sensor records a reading every _____ minutes.",
+      "back": "15",
+      "hint": "The marsh observatory",
+      "source": "81453968-c3d1-434b-a8cb-0622f5dcf87f",
+      "quote": "The sensor records a reading every 15 minutes."
+    }
+  ],
+  "history": [],
+  "sample": false
+}
